@@ -1,0 +1,16 @@
+name: sprite_06
+description: Game dinosaurus pakai Flame tanpa TexturePacker
+publish_to: 'none'
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flame: ^1.18.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/dino.png
